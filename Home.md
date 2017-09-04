@@ -11,3 +11,11 @@ Welcome to the Ienpop-website wiki!
 - Agregar imágenes propias de IENPOP al sitio 
 - Agregar logo de IENPOP al sitio
 - Mostrar la página pública
+
+**Nota**
+Es necesario configurar las siguientes variables de entorno:
+- "SIYEN_USERNAME_DB"
+- "SIYEN_HOST_DB"
+- "SIYEN_DB"
+- "SIYEN_PASSWORD_DB"
+- "SIYEN_ENCODING_DB"
