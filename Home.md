@@ -14,8 +14,11 @@ Welcome to the Ienpop-website wiki!
 
 **Nota**
 Es necesario configurar las siguientes variables de entorno:
-- "SIYEN_USERNAME_DB"
-- "SIYEN_HOST_DB"
-- "SIYEN_DB"
-- "SIYEN_PASSWORD_DB"
-- "SIYEN_ENCODING_DB"
+
+```shell
+export SIYEN_USERNAME_DB="makingdevs"
+export SIYEN_HOST_DB="localhost"
+export SIYEN_DB="ienpop"
+export SIYEN_PASSWORD_DB="makingdevs"
+export SIYEN_ENCODING_DB="utf8"
+```
