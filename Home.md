@@ -1,9 +1,8 @@
 Welcome to the Ienpop-website wiki!
 - Diseño del sitio web, con colores contrastes (azul y blanco), evitar saturación de texto y el tamaño de la fuente grande. 
 - Visualización de los cursos por sectores, los cuales son: Sector A (libreta internacional), sector B (Pescadores), sector C (Turístico) y sector D (Plataformas y barcasas).
-- Visualización de cada sector, en categorías que puede ser libreta o certificación con excepción del último sector.
-- Visualización de las sedes, junto con información de contacto y mapa de Google. 
-- Visualización de los encargados que no cuentan con una sede asignada.
+- Visualización de cada uno de los cursos impartido por el IENPOP de acuerdo a su sector, en categorías que puede ser libreta o certificación con excepción de plataformas y barcasas.
+- Visualización de las sedes, junto con información de contacto y mapa de Google correspondiente a cada una. Ademas de mostrar a cada uno de los encargados que no cuentan con una sede asignada.
 - Formulario de vista de contacto.
 - Envío de correos de acuerdo a la sede que se selecciono con copia a la oficina central en la Ciudad de México. 
 - Agregar google analytics al sitio web.
