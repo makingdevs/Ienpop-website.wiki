@@ -22,3 +22,14 @@ export SIYEN_DB="ienpop"
 export SIYEN_PASSWORD_DB="makingdevs"
 export SIYEN_ENCODING_DB="utf8"
 ```
+
+
+
+```ruby
+ENV["ADDRESS_MAIl"]
+ENV["PORT_MAIL"]
+ENV["AUTHENTICATION"]
+ENV["USER_NAME"]
+ENV["PASSWORD_MAIL"]
+ENV["ENABLE_STARTTLS_AUTO"]
+```
