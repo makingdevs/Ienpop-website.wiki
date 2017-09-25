@@ -21,6 +21,7 @@ export SIYEN_HOST_DB="localhost"
 export SIYEN_DB="ienpop"
 export SIYEN_PASSWORD_DB="makingdevs"
 export SIYEN_ENCODING_DB="utf8"
+export API_KEY
 ```
 
 
