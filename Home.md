@@ -40,6 +40,16 @@ gem install sinatra
 gem install bundler
 
 ```
+
+Para empezar a usarlo solo es necesario correr el siguiente comando: 
+```ruby
+bundle init
+```
+Y para descargar las gemas, corremos:
+
+```ruby
+bundle install
+```
 **Nota**
 Es necesario configurar las siguientes variables de entorno para la configuración de la base de datos
 
