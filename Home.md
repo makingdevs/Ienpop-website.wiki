@@ -20,6 +20,13 @@ rbenv install -l
 rbenv install 2.4.1 
 ``` 
 
+Configuramos la shell
+```ruby
+‘export PATH=“$HOME/.rbenv/bin:$PATH”’ >> ~/.zshrc
+echo ‘eval “$(rbenv init -)”’ >> ~/.zshrc
+
+```
+
 **Nota**
 Es necesario configurar las siguientes variables de entorno para la configuración de la base de datos
 
