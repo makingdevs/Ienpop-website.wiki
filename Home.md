@@ -20,6 +20,12 @@ rbenv install -l
 rbenv install 2.4.1 
 ``` 
 
+- Sinatra
+```ruby
+gem install sinatra
+
+```
+
 Configuramos la shell
 ```ruby
 ‘export PATH=“$HOME/.rbenv/bin:$PATH”’ >> ~/.zshrc
