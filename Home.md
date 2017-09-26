@@ -13,7 +13,7 @@ Welcome to the Ienpop-website wiki!
 - Mostrar la página pública.
 
 **Para instalar**
- - rbenv : Es necesario instalar rbenv para poder utilizar diferentes gemas 
+ - rbenv : Es necesario instalar rbenv para poder utilizar diferentes versiones de ruby 
 ```ruby
 brew install rbenv
 rbenv install -l
