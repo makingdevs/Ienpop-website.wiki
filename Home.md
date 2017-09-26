@@ -12,8 +12,16 @@ Welcome to the Ienpop-website wiki!
 - Agregar logo de IENPOP al sitio.
 - Mostrar la página pública.
 
+**Para instalar**
+ - rbenv : Es necesario instalar rbenv para poder utilizar diferentes gemas 
+```ruby
+brew install rbenv
+rbenv install -l
+rbenv install 2.4.1 
+``` 
+
 **Nota**
-Es necesario configurar las siguientes variables de entorno:
+Es necesario configurar las siguientes variables de entorno para la configuración de la base de datos
 
 ```shell
 export SIYEN_USERNAME_DB="makingdevs"
