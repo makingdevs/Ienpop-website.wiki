@@ -35,7 +35,7 @@ gem install sinatra
 
 ```
 
-- Bundler: Instamoa bundler
+- Bundler: Instalamos bundler
 ```ruby
 gem install bundler
 
