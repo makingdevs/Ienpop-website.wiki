@@ -17,7 +17,7 @@ Welcome to the Ienpop-website wiki!
 ```ruby
 brew install rbenv
 rbenv install -l
-rbenv install 2.4.1 
+rbenv install 2.4.0 
 ``` 
 
 
