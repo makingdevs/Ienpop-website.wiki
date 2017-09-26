@@ -35,7 +35,7 @@ gem install sinatra
 
 ```
 
-- Bundler: Instalamos bundler
+- Bundler: Instalamos bundler esto porque nos provee un entorno de Ruby para instalar gemas y las versiones correspondientes que se encuentran en el archivo gemfile
 ```ruby
 gem install bundler
 
