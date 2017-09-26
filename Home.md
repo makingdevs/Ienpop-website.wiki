@@ -20,11 +20,6 @@ rbenv install -l
 rbenv install 2.4.1 
 ``` 
 
-- Sinatra
-```ruby
-gem install sinatra
-
-```
 
 Configuramos la shell
 ```ruby
@@ -33,6 +28,18 @@ echo ‘eval “$(rbenv init -)”’ >> ~/.zshrc
 
 ```
 
+
+- Sinatra
+```ruby
+gem install sinatra
+
+```
+
+- Bundler: Instamoa bundler
+```ruby
+gem install bundler
+
+```
 **Nota**
 Es necesario configurar las siguientes variables de entorno para la configuración de la base de datos
 
