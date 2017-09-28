@@ -1,4 +1,8 @@
-Welcome to the Ienpop-website wiki!
+# ¡Bienvenido a wiki de Ienpop-website!
+
+### IENPOP WEBSITE
+En el sitio se realizo:
+ 
 - Diseño del sitio web, con colores contrastes (azul y blanco), evitar saturación de texto y el tamaño de la fuente grande. 
 - Visualización de los cursos por sectores, los cuales son: Sector A (libreta internacional), sector B (Pescadores), sector C (Turístico) y sector D (Plataformas y barcasas).
 - Visualización de cada uno de los cursos impartido por el IENPOP de acuerdo a su sector, en categorías que puede ser libreta o certificación con excepción de plataformas y barcasas.
@@ -12,30 +16,29 @@ Welcome to the Ienpop-website wiki!
 - Agregar logo de IENPOP al sitio.
 - Mostrar la página pública.
 
-**Para instalar**
- - rbenv : Es necesario instalar rbenv para poder utilizar diferentes versiones de ruby 
+## Para levantar el ambiente es necesario instalar lo siguiente:
+
+ - rbenv : Es un administrador de versiones de Ruby. La versión de Ruby que se utilizó es la 2.4.0
+
 ```ruby
 brew install rbenv
 rbenv install -l
 rbenv install 2.4.0 
-``` 
-
-
-Configuramos la shell
-```ruby
-‘export PATH=“$HOME/.rbenv/bin:$PATH”’ >> ~/.zshrc
-echo ‘eval “$(rbenv init -)”’ >> ~/.zshrc
-
 ```
+Agregar ~/.rbenv/bin al $PATH
 
+```ruby
+echo ‘export PATH=“$HOME/.rbenv/bin:$PATH”’ >> ~/.zshrc
+echo ‘eval “$(rbenv init -)”’ >> ~/.zshrc
+```
+- Sinatra: Para el desarrollo de aplicaciones ligeras y flexibles.
 
-- Sinatra
 ```ruby
 gem install sinatra
 
 ```
 
-- Bundler: Instalamos bundler esto porque nos provee un entorno de Ruby para instalar gemas y las versiones correspondientes que se encuentran en el archivo gemfile
+- Bundler: Bundler nos provee de un entorno en Ruby para instalar gemas y sus versiones correspondientes.
 ```ruby
 gem install bundler
 
@@ -50,8 +53,9 @@ Y para descargar las gemas, corremos:
 ```ruby
 bundle install
 ```
+
 **Nota**
-Es necesario configurar las siguientes variables de entorno para la configuración de la base de datos
+Es el ambiente de desarrollo es necesario configurar las siguientes variables de entorno para la configuración de la base de datos
 
 ```shell
 export SIYEN_USERNAME_DB="makingdevs"
@@ -61,14 +65,14 @@ export SIYEN_PASSWORD_DB="makingdevs"
 export SIYEN_ENCODING_DB="utf8"
 export API_KEY
 ```
-
-
+Para la configuración del envío de los datos, se externalizaron las siguientes variables de entorno:
 
 ```ruby
-ENV["ADDRESS_MAIl"]
-ENV["PORT_MAIL"]
-ENV["AUTHENTICATION"]
-ENV["USER_NAME"]
-ENV["PASSWORD_MAIL"]
-ENV["ENABLE_STARTTLS_AUTO"]
+export ADDRESS_MAIl
+export PORT_MAIL 
+export AUTHENTICATION = plain
+export USER_NAME
+export PASSWORD_MAIL
+export ENABLE_STARTTLS_AUTO = true
 ```
+
