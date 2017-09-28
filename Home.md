@@ -76,3 +76,7 @@ export PASSWORD_MAIL
 export ENABLE_STARTTLS_AUTO = true
 ```
 
+Para la visualización de los mapas de google, se externalizo la api_key
+
+## Configuración
+Para el ambiente de qa, se externalizaron para la configuración de la base de datos, el acceso a datos para el envío de correo electrónico y el api key 
