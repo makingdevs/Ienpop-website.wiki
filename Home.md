@@ -6,14 +6,15 @@ En el sitio se realizo:
 - Diseño del sitio web, con colores contrastes (azul y blanco), evitar saturación de texto y el tamaño de la fuente grande. 
 - Visualización de los cursos por sectores, los cuales son: Sector A (libreta internacional), sector B (Pescadores), sector C (Turístico) y sector D (Plataformas y barcasas).
 - Visualización de cada uno de los cursos impartido por el IENPOP de acuerdo a su sector, en categorías que puede ser libreta o certificación con excepción de plataformas y barcasas.
-- Visualización de las sedes, junto con información de contacto y mapa de Google correspondiente a cada una. Ademas de mostrar a cada uno de los encargados que no cuentan con una sede asignada.
-- Formulario de vista de contacto.
+- Visualización de las sedes, junto con información de contacto y mapa de Google correspondiente a cada una. 
+- Mostrar los encargados activos que no cuentan con una sede asignada, se mostrará su nombre y la zona en que laboran. 
+- Un formulario para el envío de correos electrónicos 
 - Envío de correos de acuerdo a la sede que se selecciono con copia a la oficina central en la Ciudad de México. 
 - Agregar google analytics al sitio web.
-- Agregar video o carrusel al home.
-- Mejorar la visibilidad de IENPOP.    
-- Agregar imágenes propias de IENPOP al sitio. 
-- Agregar logo de IENPOP al sitio.
+- Agregar video que representa a IENPOP, en la página principal del sitio.
+- Agregar visibilidad al sitio IENPOP, que sea de fácil acceso.    
+- Agregar imágenes propias de IENPOP al sitio, que se muestran en las vistas de sedes, contacto y quiénes somos. 
+- Agregar logo de IENPOP en la página principal.
 - Mostrar la página pública.
 
 ## Para levantar el ambiente es necesario instalar lo siguiente:
