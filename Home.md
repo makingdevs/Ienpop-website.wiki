@@ -79,4 +79,13 @@ export ENABLE_STARTTLS_AUTO = true
 Para la visualización de los mapas de google, se externalizo la api_key
 
 ## Configuración
-Para el ambiente de qa, se externalizaron para la configuración de la base de datos, el acceso a datos para el envío de correo electrónico y el api key 
+Para el ambiente de qa, se externalizaron para la configuración los datos: de la base, para el envío de correo electrónico y la api key por medio de un archivo <code>config.yml</code>
+
+**Nota**
+Para el despliegue en cualquier ambiente, el archivo de configuración no se especifica los ambientes, ejemplo:
+<pre>
+foo: production
+bar: bar
+
+</pre>
+
