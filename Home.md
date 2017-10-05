@@ -84,9 +84,10 @@ Para el ambiente de qa, se externalizaron para la configuración los datos: de l
 
 **Nota**
 Para el despliegue en cualquier ambiente, el archivo de configuración no se especifica los ambientes, ejemplo:
-<pre>
+```ruby
 foo: production
+   be: be
 bar: bar
 
-</pre>
+```
 
