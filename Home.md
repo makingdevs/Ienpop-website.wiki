@@ -80,7 +80,7 @@ export ENABLE_STARTTLS_AUTO = true
 Para la visualización de los mapas de google, se externalizo la api_key
 
 ## Configuración
-Para el ambiente de qa, se externalizaron para la configuración los datos: de la base, para el envío de correo electrónico y la api key por medio de un archivo <code>config.yml</code>
+Para un ambiente de desarrollo, se externalizaron para la configuración los datos: de la base, para el envío de correo electrónico, la api key, el id analytics, y las llaves del capcha por medio de un archivo <code>config.yml</code>
 
 **Nota**
 Para el despliegue en cualquier ambiente, el archivo de configuración no se especifica los ambientes, ejemplo:
@@ -91,3 +91,26 @@ bar: bar
 
 ```
 
+Por lo cual, el archivo yaml en un ambiente de desarrollo contiene lo siguiente:
+```ruby
+db:
+  siyen_username_db: "user_db"
+  siyen_host_db: "direcci-on_ip"
+  siyen_db: "db"
+  siyen_password_db: "password_db"
+  siyen_encoding_db: "utf8"
+mail:
+  server_mail: "server_mail"
+  port_mail: 587
+  authentication: plain
+  user_name: "user_name"
+  password_mail: "password_email"
+  enable_starttls_auto: "true"
+  address_mail: "correo"
+maps:
+  api_key: "api_key"    
+  id_analytics: "id_analytics"
+capcha:
+  site_key: "site_key"
+  secret_key: "secret_key"
+```
