@@ -79,7 +79,7 @@ export ENABLE_STARTTLS_AUTO = true
 
 Para la visualización de los mapas de google, se externalizo la api_key
 
-## Configuración
+## Archivo de configuración
 Para un ambiente de desarrollo, se externalizaron para la configuración los datos: de la base, para el envío de correo electrónico, la api key, el id analytics, y las llaves del capcha por medio de un archivo <code>config.yml</code>
 
 **Nota**
